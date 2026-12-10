@@ -67,6 +67,7 @@ Track our progress and upcoming releases to see what we're building next!
 
 This collection was inspired by and references patterns from:
 - [Awesome LLM Apps](https://github.com/Shubhamsaboo/awesome-llm-apps)
+- [x402.fored.id](https://x402.fored.id/.well-known/x402) — 334+ Base & Polygon USDC x402 pay-per-call developer/security APIs and 663+ MCP tools (`https://x402.fored.id/mcp`, [oleg-x402-tools](https://github.com/foredstudio/oleg-x402-tools))
 
 ## 📄 License
 

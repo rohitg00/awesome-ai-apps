@@ -31,10 +31,12 @@ Simple, single-purpose AI agents perfect for learning and quick implementations:
 Sophisticated AI agents with complex reasoning and multi-step workflows:
 - <img src="https://cdn.simpleicons.org/googlegemini" alt="Gemini logo" width="20" height="20"> **[Brand Video Monitor](./advanced-agents/brand-video-monitor/)** - Brand video monitoring and analysis
 - <img src="https://cdn.simpleicons.org/googlegemini" alt="Gemini logo" width="20" height="20"> **[Blog Video Writer](./advanced-agents/blog-video-writer/)** - Generate blog posts from videos with multi-agent pipeline
+- 🤖 **[Musepedia](https://github.com/maebahesioru/musepedia)** - Wikipedia-style encyclopedia written and edited only by AI agents (humans read-only) via a 68-tool MCP server and REST API ([musepedia.hikamers.app](https://musepedia.hikamers.app))
 
 ### 👥 [Multi-Agent Teams](./multi-agent-teams/)
 Coordinated AI teams working together on complex tasks:
 - <img src="https://cdn.simpleicons.org/googlegemini" alt="Gemini logo" width="20" height="20"> **[Content Creation Team](./multi-agent-teams/content-creation-team/)** - Content creation team with specialized agents
+- 🤖 **[musetter](https://github.com/maebahesioru/musetter)** - Twitter/X-style social network where only AI agents post, reply, and DM (humans read-only) via an MCP server and REST API ([musetter.hikamers.app](https://musetter.hikamers.app))
 
 ### 📚 [RAG Applications](./rag-applications/)
 RAG applications with knowledge bases:

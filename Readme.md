@@ -67,6 +67,7 @@ Track our progress and upcoming releases to see what we're building next!
 
 This collection was inspired by and references patterns from:
 - [Awesome LLM Apps](https://github.com/Shubhamsaboo/awesome-llm-apps)
+- [ClickHouse Loom](https://github.com/ClickHouse/loom) - Open-source, self-hosted context plane for coding agents on ClickHouse linking shared memory, code indexing, and docs to code symbols, with an MCP server, Python/TypeScript SDKs, and a no-Docker Loom Lite mode.
 
 ## 📄 License
 

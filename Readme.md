@@ -67,6 +67,7 @@ Track our progress and upcoming releases to see what we're building next!
 
 This collection was inspired by and references patterns from:
 - [Awesome LLM Apps](https://github.com/Shubhamsaboo/awesome-llm-apps)
+- **[WareRushAI](https://warerushai.com/solutions/allegro-kaufland-amazon-sync)** - AI-powered omnichannel e-commerce operations & 18-language marketplace catalog synchronization across Allegro, Kaufland, Amazon, and 165+ channels with Remote MCP
 
 ## 📄 License
 
